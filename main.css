@@ -1,0 +1,66 @@
+body{
+    background-color: #F4F7FB;
+}
+.container{
+    width: 80%;
+    margin-inline: auto;
+}
+
+.header-style{
+    background-color: #18487B;
+    color: white;
+    padding: 25px 0;
+    text-align: center;
+}
+
+.position{
+    color: #5E8EBA;
+    margin-bottom: 25px;
+}
+
+.link{
+    background-color: #2A5685;
+    padding: 10px;
+    margin: 10px;
+    color:white;
+}
+
+.main-sec-style{
+    background-color: #ffffff;
+}
+
+.main-sec-style-spacing{
+    margin-block: 2%;
+    padding: 20px;
+}
+
+.img-prof-style{
+    width:100px;
+}
+.main-sec-title{
+    color: #073E74;
+}
+
+.tech-title{
+    color: #015FB0;
+}
+.technology{
+    background-color: #F7FBFF;
+    padding: 10px;
+    margin: 10px;
+    width: 28%;
+    display: inline-block;
+}
+
+.main-sec-style-contact{
+    color: white;
+    background-color: #18487B;
+}
+.footer-style{
+    color: white;
+    background-color: #071A35;
+    text-align: center;
+}
+.A{
+    display:inline-block;
+}
