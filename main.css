@@ -1,6 +1,9 @@
 body{
     background-color: #F4F7FB;
 }
+.clear{
+    clear: both;
+}
 .container{
     width: 80%;
     margin-inline: auto;
@@ -23,14 +26,21 @@ body{
     padding: 10px;
     margin: 10px;
     color:white;
+    border-radius: 5px;
 }
 
 .main-sec-style{
     background-color: #ffffff;
 }
 
+.main-sec-style div img{
+    border-radius: 50%;
+    float: left;
+    margin-right: 20px;
+}
+
 .main-sec-style-spacing{
-    margin-block: 2%;
+    margin-block: 20px;
     padding: 20px;
 }
 
